@@ -29,7 +29,7 @@ tech description
 | Launch mass of MRKK, tonnes | 2400 |
 | Payload mass, tonnes | 105 |
 | Max total useful power in flight, million hp | 170 |
-| Propellants – Block Ts | LOX–LH2 |s
+| Propellants – Block Ts | LOX–LH2 |
 | Propellants – Block A | LOX–RG-1 (kerosene) |
 | Launch vehicle height, meters | 60 |
 | Launch vehicle width, meters | 18 |
