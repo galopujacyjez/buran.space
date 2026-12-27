@@ -35,7 +35,10 @@ The airframe is divided into five major sections:
 - vertical stabiliser with rudder-airbrake
 - body flap
 
-![Buran airframe components: 1 - nosecap, 2 - forward fuselage, 3 - forward ODU block, 4 - Cabin Module, 5 - wing, 6 - leading edge RCC segments, 7 - elevons, 8 - elevon panels, 9 - mid-fuselage, 10 - vertical stabilizer, 11 - rudder-airbrake, 12 - aft fuselage, 13 - body flap, 14 - payload bay door segments, 15 - main landing gear door, 16 - main landing gear, 17 - nose landing gear door, 18 - nose landing gear, 19 - crew access hatch. Image: Semyonov, ed., 1995]({{ '/assets/images/airframe_diag.jpg' | relative_url }}){: width="500" }
+<figure>
+  <img src="{{ '/assets/images/airframe_diag.jpg' | relative_url }}" alt="Buran airframe components diagram" width="500">
+  <figcaption>Buran airframe components: 1 - nosecap, 2 - forward fuselage, 3 - forward ODU block, 4 - Cabin Module, 5 - wing, 6 - leading edge RCC segments, 7 - elevons, 8 - elevon panels, 9 - mid-fuselage, 10 - vertical stabilizer, 11 - rudder-airbrake, 12 - aft fuselage, 13 - body flap, 14 - payload bay door segments, 15 - main landing gear door, 16 - main landing gear, 17 - nose landing gear door, 18 - nose landing gear, 19 - crew access hatch. Image: Semyonov, ed., 1995</figcaption>
+</figure>
 
 The airframe and hardware required for atmospheric flight account for approximately 40% of the launch mass of the orbiter. Systems required for in-space operation (propulsion, power, communications, avionics) make up the next 20% of the launch mass. Payload systems and non-deployable payloads account for up to 11% of the launch mass.
 
