@@ -37,10 +37,12 @@ configurations.
 <figure>
   <img src="{{ '/assets/images/ok_ml1_static_test.jpg' | relative_url }}" alt="Alt text" width="500">
   <figcaption><a href="https://example.com">The airframe for OK-ML1 during static testing at TsAGI.</a> Photo: Aviatsionno-Kosmicheskiye Sistemy, 1997</figcaption>
+</figure>
 
 <figure>
   <img src="{{ '/assets/images/ok_ml1_on_atlant.jpg' | relative_url }}" alt="Alt text" width="500">
   <figcaption><a href="https://example.com">OK-M on the Myasishchev VM-T Atlant.</a> Photo: Mnogorazovaya kosmicheskaya sistema "Energiya-Buran", 2004</figcaption>
+</figure>
 
 Together with article OK-MT (which was used for the majority of this work) and OK-KS, OK-M
 was used for prototyping of the layout of the onboard equipment, including pneumatic and
@@ -64,6 +66,7 @@ including tests of in-flight refuelling, and was then delivered to Baikonur in D
 <figure>
   <img src="{{ '/assets/images/ok_ml1_mik_ok_test.jpg' | relative_url }}" alt="Alt text" width="500">
   <figcaption><a href="https://example.com">OK-ML1 in the acoustic testing bay of MIK OK.</a> Photo: Jaap Terweij</figcaption>
+</figure>
 
 Once in Baikonur, the orbiter was used for interface tests in MIK OK and some time later mated
 with Energia 4M for integration tests at the MZK from January to February 1986 (the Energia
@@ -77,6 +80,7 @@ simulated propellants. [^4] [^5]
 <figure>
   <img src="{{ '/assets/images/ok_ml1_pad_test.jpg' | relative_url }}" alt="Alt text" width="500">
   <figcaption><a href="https://example.com">OK-ML1 on an Energia test article arriving at launch pad 110/37.</a> Photo: Roscosmos</figcaption>
+</figure>
 
 In June 1991, OK-M was mated with Energia test article 3D and rolled out to the newly
 finished SDI for dynamic testing. Before the SDI rollout, the orbiter was "on display" in
@@ -85,6 +89,7 @@ MIK OK and was often shown to journalists who were visiting the cosmodrome.
 <figure>
   <img src="{{ '/assets/images/ok_ml1_sdi.jpg' | relative_url }}" alt="Alt text" width="500">
   <figcaption><a href="https://example.com">OK-ML1 on an Energia test article erected at the Dynamic Test Stand (SDI).</a> Photo: buran.ru / Vadim Lukashevich</figcaption>
+</figure>
 
 After the conclusion of the test program, OK-M was placed on the test firing stand at site 254
 and left to the mercy of souvenir-hungry tourists and the elements, before finally being moved
