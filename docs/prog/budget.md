@@ -24,13 +24,15 @@ INTRO
 
 The total expenditure until 1990 is quoted at 15,600 million rubles. Of that amount, 11,500 million accounts for “experimental work” or R&D, which is defined as all work done in the design and development of the system, including hardware manufacturing and the cost of launching the two test flights. The remaining 4,100 million rubles is the capital expenditure.
 
-### Table 1.  Program expenditure as of January 1991 in 1990 rubles (millions).
-
 | Year | 1976–1989 (actual) | 1990 (provisional) | 1991–1995 (planned) | Total until 1995 |
 |---|---|---|---|---|
 | R&D spending | 11,500 | 800 | 5,400 | 17,700 |
 | Cap Ex spending | 4,100 | 100 | 400 | 4,600 |
 | Total spending | 15,600 | 900 | 5,800 | 22,300 |
+{: .compact }
+
+Table 1.  Program expenditure as of January 1991 in 1990 rubles (millions).
+{: .caption }
 
 The memoirs of Energia Chief Designer Boris Gubanov helpfully mention program spending during individual years, allowing us to fill in the missing values between 1990 and 1993, when the program shut down.
 
@@ -70,7 +72,8 @@ Officially, the Energia-Buran system would enter operational service after compl
 
 All in all, the total spending required to bring the program to operational status by 1996 was calculated as 22.3 billion rubles in 1990 terms, or 92.5 billion US dollars in 2026 money.
 
-Cost per flight
+### Cost per flight
+
 The document also includes a summary of the cost breakdown of an Energia-Buran launch.
 
 Just like with the Space Shuttle, Buran launch costs would be brought down if it launched at or near the maximum cadence, which was limited by the Energia processing facilities at Baikonur to six flights per year. For the maximum six flights, the amortised facilities cost was listed at 10 million rubles per flight vs 65 million per calendar year.
