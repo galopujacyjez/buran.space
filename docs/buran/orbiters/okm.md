@@ -90,8 +90,8 @@ asfasfasf
 </figure>
 
 In June 1991, OK-M was mated with Energia test article 3D and rolled out to the newly finished SDI for dynamic testing. Before the SDI rollout, the orbiter was "on display" in MIK OK and was often shown to journalists who were visiting the cosmodrome.
-{: .clear }
 
+{: .clear }
 fafafaf
 
 <figure>
