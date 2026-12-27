@@ -82,9 +82,17 @@ simulated propellants. [^4] [^5]
   <figcaption><a href="https://example.com">OK-ML1 on an Energia test article arriving at launch pad 110/37.</a> Photo: Roscosmos</figcaption>
 </figure>
 
-In June 1991, OK-M was mated with Energia test article 3D and rolled out to the newly
-finished SDI for dynamic testing. Before the SDI rollout, the orbiter was "on display" in
-MIK OK and was often shown to journalists who were visiting the cosmodrome.
+asfasfasf
+
+<figure class="float-right">
+  <img src="{{ '/assets/images/ok_ml1_sdi.jpg' | relative_url }}" alt="Alt text">
+  <figcaption><a href="https://example.com">OK-ML1 on an Energia test article erected at the Dynamic Test Stand (SDI).</a> Photo: buran.ru / Vadim Lukashevich</figcaption>
+</figure>
+
+In June 1991, OK-M was mated with Energia test article 3D and rolled out to the newly finished SDI for dynamic testing. Before the SDI rollout, the orbiter was "on display" in MIK OK and was often shown to journalists who were visiting the cosmodrome.
+{: .clear }
+
+fafafaf
 
 <figure>
   <img src="{{ '/assets/images/ok_ml1_sdi.jpg' | relative_url }}" alt="Alt text" width="500">
