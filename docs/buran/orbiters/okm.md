@@ -26,8 +26,6 @@ description: Buran test article OK-M.
   <dd>OK-M (<i>Orbitalnyy Korabl — Maket</i> | Orbital Ship — Model), OK-ML1 (<i>Orbitalnyy Korabl — Maket Letnyy 1</i> | Orbital Ship — Flight Model 1)</dd>
 </dl>
 
-
-
 Test article OK-M was built for vibration and static load testing. Its inertial, structural
 and rigidity characteristics fully mirror those of a flight orbiter and the on-board equipment
 is represented by mass simulators. Vibration tests on flight articles and full-size test
@@ -36,11 +34,13 @@ and the orbital flight test. The main objectives were to investigate aeroelastic
 determine the dynamic characteristics of the airframe in test, transport and flight
 configurations.
 
-![OK-M on the Myasishchev VM-T Atlant]({{ site.baseurl }}/assets/images/ok-m-vm-t-atlant.jpeg)
-*OK-M on the Myasishchev VM-T Atlant. Photo: Mnogorazovaya kosmicheskaya sistema "Energiya-Buran", 2004*
+<figure>
+  <img src="{{ '/assets/images/ok_ml1_static_test.jpg' | relative_url }}" alt="Alt text" width="500">
+  <figcaption><a href="https://example.com">The airframe for OK-ML1 during static testing at TsAGI.</a> Photo: Aviatsionno-Kosmicheskiye Sistemy, 1997</figcaption>
 
-![Buran airframe during static testing at TsAGI]({{ site.baseurl }}/assets/images/ok-m-tsagi-static.jpg)
-*Buran airframe (likely OK-M) during static testing at TsAGI. Photo: Aviatsionno-Kosmicheskiye Sistemy, 1997*
+<figure>
+  <img src="{{ '/assets/images/ok_ml1_on_atlant.jpg' | relative_url }}" alt="Alt text" width="500">
+  <figcaption><a href="https://example.com">OK-M on the Myasishchev VM-T Atlant.</a> Photo: Mnogorazovaya kosmicheskaya sistema "Energiya-Buran", 2004</figcaption>
 
 Together with article OK-MT (which was used for the majority of this work) and OK-KS, OK-M
 was used for prototyping of the layout of the onboard equipment, including pneumatic and
@@ -61,21 +61,30 @@ the second part, the characteristics with the launch vehicle were examined durin
 tests. OK-M was later used for air transportation tests aboard the Myasishchev VM-T Atlant,
 including tests of in-flight refuelling, and was then delivered to Baikonur in December 1983.
 
-![OK-M on pad 110/37]({{ site.baseurl }}/assets/images/ok-m-pad-110-37.jpeg)
-*OK-M on pad 110/37. Photo: [yaplakal.ru](https://www.yaplakal.com/forum28/st/50/topic1598287.html)*
+<figure>
+  <img src="{{ '/assets/images/ok_ml1_mik_ok_test.jpg' | relative_url }}" alt="Alt text" width="500">
+  <figcaption><a href="https://example.com">OK-ML1 in the acoustic testing bay of MIK OK.</a> Photo: Jaap Terweij</figcaption>
 
 Once in Baikonur, the orbiter was used for interface tests in MIK OK and some time later mated
 with Energia 4M for integration tests at the MZK from January to February 1986 (the Energia
 4M — OK-M stack was designated 4MP1). Then, Energia 4M was destacked to be used for other
-tests and later stacked with OK-M again for fueling and dynamic tests at the UKSS and launch
+tests and later stacked with OK-M again for fueling and dynamic tests at the launch
 complex, this time under the designator 4MKS-D. Those took place between August 13 and
 August 28 1986 at the UKSS and between August 29 and October 4 1986 at pad 110/37, where the
 hydrogen burn-off system was also tested; on both occasions Energia's tanks were filled with
 simulated propellants. [^4] [^5]
 
+<figure>
+  <img src="{{ '/assets/images/ok_ml1_pad_test.jpg' | relative_url }}" alt="Alt text" width="500">
+  <figcaption><a href="https://example.com">OK-ML1 on an Energia test article arriving at launch pad 110/37.</a> Photo: Roscosmos</figcaption>
+
 In June 1991, OK-M was mated with Energia test article 3D and rolled out to the newly
 finished SDI for dynamic testing. Before the SDI rollout, the orbiter was "on display" in
 MIK OK and was often shown to journalists who were visiting the cosmodrome.
+
+<figure>
+  <img src="{{ '/assets/images/ok_ml1_sdi.jpg' | relative_url }}" alt="Alt text" width="500">
+  <figcaption><a href="https://example.com">OK-ML1 on an Energia test article erected at the Dynamic Test Stand (SDI).</a> Photo: buran.ru / Vadim Lukashevich</figcaption>
 
 After the conclusion of the test program, OK-M was placed on the test firing stand at site 254
 and left to the mercy of souvenir-hungry tourists and the elements, before finally being moved
@@ -83,13 +92,9 @@ next to the Baikonur Cosmodrome Museum in January 2007. The outside of the orbit
 and repainted to resemble the first flight orbiter and a museum exhibit was built inside the
 payload bay.
 
+
+
 During its "operational" life, OK-M's black tiles on the forward fuselage were arranged in a
 characteristic "low-rise" pattern and a wide strip on the underside of the wing near the
 elevons (sometimes also the elevons themselves) was light-colored instead of black. The orbiter
 also sported mock-up turbojet nacelles before the jet engines were cancelled.
-
-![OK-M in the anechoic chamber in MIK OK]({{ site.baseurl }}/assets/images/ok-m-anechoic-mik-ok.jpeg)
-*OK-M in the anechoic chamber in MIK OK. Photo: Aviation Week and Space Technology, January 9 1989, p.23.*
-
-![OK-M at the Baikonur Cosmodrome Museum]({{ site.baseurl }}/assets/images/ok-m-baikonur-museum.jpeg)
-*OK-M at the Baikonur Cosmodrome Museum. Photo: [yablor.ru](https://yablor.ru/blogs/baykonur-energiya-i-buran/541573)*

@@ -4,7 +4,7 @@ nav_order: 3
 has_children: true
 nav_exclude: false
 search_exclude: false
-has_toc: true
+has_toc: false
 
 permalink: /buran/orbiters/
 #last_modified_date: 2026-01-01
@@ -17,16 +17,7 @@ description: Buran orbiter fleet.
 
 ## Buran orbiter fleet
 
-While only one Buran orbiter has ever flown to space, the program produced a surprisingly
-large number of vehicles. Like Rockwell's STA-098 and OV-101, Buran test article airframes
-were built to the same drawings as flight orbiters, but the Soviet "preference" for
-hardware-rich development resulted in as many as fifteen airframes at various stages of completion
-built over the course of the program, with seven vehicles fully assembled at the airframe level.
-It is currently possible to visit seven Buran orbiters (one of which is made from airframe
-segments belonging to three serial numbers) at various museums around the world or in Baikonur. The rest have been destroyed.
-
-### Table of contents
-- 
+While only one Buran orbiter has ever flown to space, as many as fifteen airframes were manufactured to varying levels of completion. Of these, five were flight-specification orbiters and the rest were full-scale test articles, built to the same drawings as flight orbiters. By the time the program was shut down, seven orbiters were fully assembled at the airframe-level---three flight-specification orbiters and four test articles. As of December 2026, seven orbiters (one built from segments belonging to three serial numbers) are on display in Kazakhstan, Russia and Germany. The rest have been destroyed.
 
 ## Airframe log
 
@@ -35,7 +26,7 @@ segments belonging to three serial numbers) at various museums around the world 
 
 | Serial no. | Designator | Description |
 |---|---|---|
-| 1.01 | [1K *Buran*](/buran/orbiters/1kburan/) | The first operational orbiter of the program. Flew the only orbital flight of the program. Destroyed in 2002. |
+| 1.01 | [1K *Buran*](/buran/orbiters/1kburan/) | The first operational orbiter. Flew the only orbital flight of the program. Destroyed in 2002. |
 | 1.02 | [2K](/buran/orbiters/2k/) | The second operational orbiter, arrived in Baikonur on 23 March 1988. Flight readiness at the beginning of 1993 was estimated at 95–97%. Moved to the MZK building in 1995. |
 | 2.01 | [3K](/buran/orbiters/3k/) | The first Additional Order orbiter and the third flight orbiter of the program. Construction stopped in 1993 at about 30–50% readiness. Moved from the TMZ to a pier in Khimki in 2004. Moved to Zhukovsky in 2011. In 2021 bought by Vadim Zadorozhny and moved to Medyn, then UMMC in 2024. |
 | 2.02 | [4K](/buran/orbiters/4k/) | The second Additional Order orbiter. Construction of the partially assembled fuselage stopped in 1989. Scrapped in Autumn 1995. |
@@ -67,12 +58,11 @@ and 5K for the flight orbiters and appended a number to denote either a particul
 the orbiter or the configuration for that flight: 1K2 is Flight 2 of orbiter 1K or orbiter 1K
 as configured for Flight 2.
 
-Only 1K ever officially received a name — "*Buran*". Orbiter 2K is sometimes referred to as *Ptichka*,
+Only 1K ever officially received a name---*Buran*. Orbiter 2K is sometimes referred to as *Ptichka*,
 which was a nickname for all orbiters (lit. "little bird"), but was used to describe 2K in
 Western publications as early as November 7th 1988. There is speculation the orbiter could have
-received the name Burya, reusing the names of Myasishchev and Lavochkin's cruise missile
-projects of the 50s and continuing the theme of powerful natural phenomena. 3K could have
-potentially received the name Baykal as a reuse of *Buran*'s "original" name.[^1]
+received the name *Burya*, reusing the names of Myasishchev and Lavochkin's cruise missile
+projects of the 1950s and continuing the theme of powerful natural phenomena. [^1]
 
 NPO Molniya, the organization tasked with manufacturing the airframes, used separate Ministry
 of Aviation Industry (MAP) airframe designators.
@@ -119,6 +109,9 @@ orbiters were renamed to OK-M and OK-GLI, respectively.[^3] [^4]
 [^2]: [1976 Resolution on the development of a reusable space system and future space complexes no. 132-51](/documents/132_51)
 [^3]: [buran.ru/htm/str217.htm](https://www.buran.ru/htm/str217.htm)
 [^4]: [V.P. Glushko, Report at the party and economic activist meeting on July 16, 1981, 1981, Arch. No. 19171, l. 24–39](https://epizodsspace.airbase.ru/bibl/glushko/izbran-rab-glushko/3/01.html)
+
+
+
 
 
 [^1]: Yu. Semyonov (ed.), Raketno-kosmicheskaya korporatsiya Energiya 1946–1996, Moscow, 1996

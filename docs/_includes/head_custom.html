@@ -43,3 +43,27 @@
         });
     });
 </script>
+
+<style>
+  .main-content img { cursor: zoom-in; }
+  .zoom { padding: 0; border: 0; background: transparent; max-width: 95vw; max-height: 95vh; cursor: zoom-out; }
+  .zoom img { display: block; max-width: 95vw; max-height: 95vh; }
+  .zoom::backdrop { background: rgba(0, 0, 0, 0.85); }
+</style>
+
+<script>
+  document.addEventListener('click', (e) => {
+    const open = e.target.closest('.zoom');
+    if (open) return open.remove();
+    if (!e.target.matches('.main-content img') || e.target.closest('a')) return;
+    const dialog = document.createElement('dialog');
+    dialog.className = 'zoom';
+    const img = document.createElement('img');
+    img.src = e.target.src;
+    img.alt = e.target.alt;
+    dialog.append(img);
+    dialog.addEventListener('close', () => dialog.remove());
+    document.body.append(dialog);
+    dialog.showModal();
+  });
+</script>
