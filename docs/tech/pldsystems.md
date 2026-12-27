@@ -31,8 +31,8 @@ With the maximum 30-tonne payload to be deployed at the 200 km, 50.7-degree circ
 [p.46]
 
 Payloads are installed in the orbiter through the Payload Attachment System (SKPG), a set of fixed and releasable payload trunnion fixtures. The releasable fixtures are electrically driven and can be used to both deploy and capture payloads through commands issued autonomously by the flight computer or by a crew member from the [RM-5 workstation](/tech/cabinmodule/#workstations).
-The SKPG fixtures are attached to the orbiter through bridge fittings, which are supported by bridge attachment points machined into every other mid-fuselage frame. Twelve attachment points are located on each side of the payload bay; a bridge fitting can be installed between any two neighboring attachment points.
-The bridge fitting is secured to the sill longeron with four bolts below the cradle's top edge. Along the top edge, a number of indexed positions are available for the fixtures. Each bridge fitting can hold one or multiple trunnion fixtures for both deployable payloads and fixed payloads like laboratory modules, extra propellant tanks or hardware pallets.
+The SKPG fixtures are attached to the orbiter through bridge fittings, which are attached to any two neighboring bridge attachment points and secured to the sill longeron by four bolts. Twelve attachment points are available on each side of the payload bay, machined into every second fuselage frame.
+Along the top edge, a number of indexed positions are available for the fixtures. Each bridge fitting can hold one or multiple trunnion fixtures for both deployable payloads and fixed payloads like laboratory modules, extra propellant tanks or hardware pallets.
 Payloads are attached through trunnions to two fixtures at the forward end and any one or both fixtures at the aft end. The trunnions are held in the fixtures through ball bearings and carry only vertical and longitudinal loads, being isolated from all bending and torsional loads. Along the center of the payload bay, a beam is installed between two neighboring frames which braces the payload's keel support against transverse loads.
 Shorter non-deployable payloads can also be attached through a system of three supports, with one trunnion fixture on each side of the payload bay and a lower support held by a ball socket. Smaller payloads and non-deployable hardware up to one tonne can be attached to one bridge fitting only, e.g. the SPK pallet. [A]  1.4.2
 
@@ -59,5 +59,5 @@ shuttle (1999, 104% throttle) 203km due east (28.5) is 55,250 lbs (25.1 t)
 
 ## Bibliography
 Semyonov, 1995, ch. 1.2 [A]
-[^2] Reusable Space System with Orbital Ship OK-92 - Technical Reference p. 3 
-[^3] AKS p.31
+[^2]: Reusable Space System with Orbital Ship OK-92 - Technical Reference p. 3 
+[^3]: AKS p.31
