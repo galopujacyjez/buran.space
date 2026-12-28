@@ -38,3 +38,28 @@ table.compact {
     white-space: nowrap;
   }
 }
+
+.figure-row {
+  display: flex;
+  gap: 1em;
+  align-items: flex-start;
+
+  figure {
+    flex: 1;
+    min-width: 0;
+    margin: 0 0 1em;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 500px) {
+  .figure-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
